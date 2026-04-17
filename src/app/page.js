@@ -6,7 +6,7 @@ import TendingApps from "@/components/homepage/TendingApps";
 export default function Home() {
   return (
     <>
-    {/* <Banner /> */}
+    <Banner />
     <Stats />
     <TendingApps />
     

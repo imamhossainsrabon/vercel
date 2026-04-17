@@ -5,7 +5,7 @@ const useApps = () => {
   const [loading, setLoading] = useState(true)
   useEffect(() => {
     const fetchData = async () => {
-      const res = await fetch("https://my-conceptual-2.vercel.app/data.json");
+      const res = await fetch("https://vercel-wine-alpha.vercel.app/data.json");
       const data = await res.json();    
       setTimeout(() => {
           setApps(data);
